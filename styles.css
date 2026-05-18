@@ -1,0 +1,40 @@
+body {
+	background-color: #202733;
+}
+main {
+	display: flex;
+	flex-direction: column;
+	background-color: #313a48;
+	margin: auto;
+	text-align: center;
+	margin-top: 15%;
+	width: 40%;
+	justify-content: center;
+	padding: 25px;
+}
+.top {
+	display: flex;
+	flex-direction: column;
+	align-self: center;
+}
+.equal {
+	display: flex;
+
+	margin-top: 5%;
+	margin-bottom: 5%;
+}
+hr {
+	display: flex;
+	width: 30%;
+	padding-right: 5%;
+	padding-left: 5%;
+}
+.green {
+	display: flex;
+	justify-content: center;
+	background-color: #53ffaa;
+	padding: 15px;
+	border-radius: 999px;
+	width: max-content;
+	align-self: center;
+}
